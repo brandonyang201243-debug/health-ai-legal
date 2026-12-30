@@ -1,2 +1,0 @@
-# health-ai-legal
-sup
